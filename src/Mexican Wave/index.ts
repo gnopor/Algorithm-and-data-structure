@@ -6,9 +6,9 @@ export function wave(str: string): Array<string> {
 
   for (let i = 0; i < length; i++) {
     if (!splitted[i].trim()) continue;
-    const snapchot = [...splitted];
-    snapchot[i] = splitted[i].toUpperCase();
-    result.push(snapchot.join(""));
+    const snapshot = [...splitted];
+    snapshot[i] = splitted[i].toUpperCase();
+    result.push(snapshot.join(""));
   }
 
   return result;
